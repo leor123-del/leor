@@ -1,0 +1,7 @@
+git init
+echo "# 项目名称" > README.md
+git add README.md
+git commit -m "initialize repository"
+git branch -M main
+git remote add origin https://github.com/你的用户名/你的仓库名.git
+git push -u origin main
